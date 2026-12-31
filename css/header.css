@@ -1,0 +1,24 @@
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 38px 48px;
+  background-color: var(--background-tertiary-color);
+}
+
+.bussola {
+  display: inline-block;
+  width: 68px;
+  height: 64px;
+}
+
+.menu {
+  display: inline-block;
+  margin-top: 24px;
+  align-items: flex-start;
+}
+
+nav{
+    display: none;
+}

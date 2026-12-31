@@ -5,3 +5,16 @@ body, img, h1, p, fieldset, legend, label, input, select, textarea, button {
     box-sizing: border-box;
 }
 
+:root{
+    --background-primary-color: #ffffff;
+    --background-secondary-color: #F5F5F5;
+    --background-tertiary-color: #000000;
+
+    --button-primary-color: #B81515;
+    --button-secondary-color: #8F0101;
+
+    --text-primary-color: #ffffff;
+    --text-secondary-color: #222222;
+    --text-tertiary-color: #8F0101;
+
+}

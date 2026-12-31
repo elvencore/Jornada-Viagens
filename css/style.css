@@ -5,6 +5,13 @@ body, img, h1, p, fieldset, legend, label, input, select, textarea, button {
     box-sizing: border-box;
 }
 
+@font-face {
+    font-family: Montserrat;
+    src: url(../fonts/Montserrat-VariableFont_wght.ttf);
+    font-style: normal;
+    font-display: swap;
+}
+
 :root{
     --background-primary-color: #ffffff;
     --background-secondary-color: #F5F5F5;
@@ -17,4 +24,11 @@ body, img, h1, p, fieldset, legend, label, input, select, textarea, button {
     --text-secondary-color: #222222;
     --text-tertiary-color: #8F0101;
 
+    --font-bold: 700;
+    --font-regular: 400;
+}
+
+h1{
+    font-family: Montserrat;
+    font-weight: var(--font-bold);
 }
